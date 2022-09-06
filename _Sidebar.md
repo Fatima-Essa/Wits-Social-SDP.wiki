@@ -3,7 +3,6 @@
 - [[Home]]
 - [[Requirements Analysis Document]]
 - [[Product Requirements]]
-- [[Software Architecture and Design]]
 - [[Proposed Software Development Timeline]]
 - [[Proposed Software Stack]]
 - [[Sprint 1 - Proof of Scrum Meetings]]
