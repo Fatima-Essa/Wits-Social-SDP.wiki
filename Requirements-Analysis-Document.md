@@ -1,259 +1,91 @@
-Daily Scrum Meetings were done via discord. All text below if from said platform. In person meeting were done multiple times and a record was kept as a matter of meeting minutes. Please find those attached. The duration of sprint 1 ran from 08/16/2022(our initial client meeting) up until 09/06/2022, thus our chats range within that range. Please note there were no online daily check-ins on the days we had in-person/virtual online meetings.
+# Purpose, Audience and Scope
 
-**mzaidally — 09/23/2022**
+Online Learning Platforms have become increasingly popular. At this moment, online learning is becoming a huge catalyser for people and companies to help the adoption of this rapid change in the world. A big challenge is upon learners as they do not know where to put their efforts. With so man online platforms and even more courses it is difficult for users to truly know what to do. We strive to solve the challenges for both students and teachers. An interactive application with extreme legibility and credibility is what the general public needs and thus it is what we will provide. Our application sets out to maximise productivity and reduce frustration and burn-out. An architectural style (or architectural pattern) is a general, reusable solution to a commonly occurring problem in software architecture within a given context.
+In out given application we have a client-server architectural style.
 
-Installed flutter and did a sample project on vs code
+# Overview
 
-**Zainab Manack — 09/23/2022**
+Since the use of Online Learning Platforms has increased drastically in the past 2 years alone, teachers and students alike commonly struggle with online learning platforms at their disposal. Here is where we come in! With our web-based application, here are a few of the high level functionalities users will have at their disposal:
 
-Installed and set up Flutter (edited)
+* Create (teacher) and subscribe to (student) online courses 
+* Upload resources to a course which are split up by topics (e.g. slides, videos, etc.) (teacher) 
+* Rate and comment on a course (student)
+* Run quizzes for a course as well as instantiate a marking process (teacher)
+* Ask and answer questions on a forum
+* Send notifications to students (teacher) 
+ 
+# High Level Functional and Non-Functional Requirements
 
-**Ibrahim — 09/23/2022**
+## Functional Requirements
 
-Decided on an ide to use and tested out flutter
+Functional requirements define the basic system behaviour. Essentially, they are what the system does or must not do, and can be thought of in terms of how the system responds to inputs. Functional requirements for our application include:
 
-**Yusuf_ — 09/23/2022**
+### Universal-User Requirements
 
-Installed,setup flutter
+All users will have the ability to:
 
-**Mikhail — 09/23/2022**
+* Register a new account
+* Login to their existing account if they provide authenticated login details
+* Access to a landing homepage to choose between student and teacher view
+* The ability to change between student and teacher view
+* Upload a profile picture
+* Logout
 
-Installed flutter and set it up. Plan on doing a sample project.
+### Teacher-User Requirements
 
-**Fatima — 09/23/2022**
+Teachers will have the ability to:
 
-Installed and set up flutter and reconciled meeting minutes
+* Have a homepage with their relevant details and functionality
+* Create a course with a name, description, category and an image upload
+* View all courses created by user as a list
+* Create topics for courses created by uses
+* Upload resources (pdfs and videos) for specific course topics
+* View all already uploaded resources for all course topics
+* Have a singular page for each course with relevant information (from list view)
+* View account page and change over to student view
 
-**Yusuf_ — 09/24/2022**
+### Student-User Requirements
 
-Made a taiga account,done a sample project on flutter
+Students will have the ability to: 
 
-**Ibrahim — 09/24/2022**
+* Have a homepage with their relevant details and functionality
+* Have a homepage that displays all courses available from teachers. This can be filtered by category
+* When a course is clicked on in the home page, a pop-up is rendered will additional information on said course.
+* Student can subscribe to courses and view all their subscriptions
+* Student can view topics within a course they are subscribed to
+* Student can view all resources for subscribed to courses
+* Students can download all resources available to them
+* View account page and change over to teacher view
 
-Watched videos about flutter
+### System Requirements
 
-**Zainab Manack — 09/24/2022**
+Since the application is web-based, it will be able to be used on all browsers upon all devices.
 
-Started a sample flutter project
+## Non-Functional Requirements 
 
-**Mikhail — 09/24/2022**
+Non-functional requirements are product properties and focus on user expectations and do not affect the basic functionality of the system. Non-Functional requirements for the Social Media web-application (Wits Social) include:
 
-Did a sample project from a website and tried to understand dart.
+### Performance
 
-**mzaidally — 09/24/2022**
+User must be able to switch between pages on the app promptly with the speed of their internet connection being the only bottleneck
+Models should have a fast enough response time in order to still provide a good user experience
 
-In the process on syncing firebase with vscode, created a project called “register” on firebase
+### Reliability/Availability
 
-**Fatima — 09/24/2022**
+The server hosting the application should run without end(except for system maintenance) in order to make the application available at all times of the day, accommodating for all users across the world.
 
-Attempted syncing firebase with flutter and android studio.
+### Usability 
 
-**Yusuf_ — 09/25/2022**
+All buttons should be clearly visible in order to make functionality apparent.
+Color scheme will be simple yet contrasting in order to not overwhelm the user but instead provide a visually appealing experience.
 
-Encountered issues with flutter and dart. Did some research to understand dart better. I plan on doing some database work to make firebase full proof.
+### Security
 
-**Ibrahim — 09/25/2022**
+Only users with authenticated login credentials can sign in.
+User passwords must be encrypted
 
-Did a sample project with flutter and firebase. I plan on starting with the login UI soon.
+### Scalability
 
-**Zainab Manack — 09/25/2022**
-
-Completed flutter sample project. Got a better understanding of the platform and plan on starting with main project soon.
-
-**Mikhail — 09/25/2022**
-
-Made a logo for application and got feedback. Collaborated with Mzaid to work on firebase.
-
-**mzaidally — 09/25/2022**
-
-Collaborated with Mikhail on Firebase.
-
-**Fatima — 09/25/2022**
-
-Did a sample project and tried to link firebase to flutter.
-
-**Yusuf_ — 09/26/2022**
-
-Worked on understanding flutter dependencies and how to import/implement them
-
-**Mikhail — 09/26/2022**
-
-Worked on UI designs. Plan on getting feedback from the rest of the group.
-
-**Zainab Manack — 09/26/2022**
-
-Worked on setting up flutter again as I got a new laptop
-
-**Fatima - 09/26/2022**
-
-Worked on UI design for login plan on getting feedback from the group
-
-**mzaidally - 09/26/2022**
-
-Created java android studio back up plan
-
-**Ibrahim - 09/26/2022**
-
-Created project rough outline to get a better understanding before starting 
-
-**Yusuf_ — 09/27/2022**
-
-Watched vidoes about databases , register and logins
-
-**mzaidally — 09/27/2022**
-
-Creating the database in firebase
-
-**Yusuf_ — 09/28/2022**
-
-Installed android studio and researched hive
-
-**Zainab Manack — 09/28/2022**
-
-Installed android studio and researched hive
-
-**Zainab Manack — 09/29/2022**
-
-Installed Flutter
-
-**Yusuf_ — 09/29/2022**
-
-Read over SD notes
-
-**Yusuf_ — 09/30/2022**
-
-Done a sample project on android studio and tried integrating firebase
-
-**Zainab Manack — 09/30/2022**
-
-Did a sample android studio project and created a taiga account
-
-**mzaidally — 09/30/2022**
-
-Studied SD to help with Projecy
-
-**mzaidally — 09/31/2022**
-
-Stressful day working on the project at campus but made a lot of headway
-
-**Yusuf_ — 09/31/2022**
-
-Trying to get firebase to work with vs code
-
-**Fatima — 09/05/2022**
-
-Hey guys. Can everyone please send an update of what they’ve done over the weekend and the plans for today Thanks!
-
-**Yusuf_ — 09/05/2022**
-
-Leaned theory Begin login UI and wait for register page to be done to begin with code (edited)
-
-**Zainab Manack — 09/05/2022**
-
-Tried different flutter home page designs. Plan to start working on homepage UI (edited)
-
-**Fatima — 09/05/2022**
-
-Set up Google drive and document for documentation. Attempted some code in flutter to understand how it works. Plans for the week ahead(for everyone including me) include finishing up the major components by Friday and updating documentation as we go. The weekend will be used for final touches such as testing and overall polish.
-
-**mzaidally — 09/06/2022**
-
-On the verge of finishing register login and homepage
-
-**Zainab Manack — 09/06/2022**
-
-Continued working on a homepage design. Plan to complete a basic homepage layout tomorrow including Account page button. (edited)
-
-**Fatima — 09/06/2022**
-
-Worked on requirements documentation as well as meeting minutes and fixing a error with android studio and flutter import. Encountered no errors however it did take a while. Plan to work on the register page page design tomorrow.
-
-**Ibrahim - 09/06/2022**
-
-Worked on login page. Encountered some import errors
-
-**mzaidally — 09/06/2022**
-
-Gave up on flutter working on android Java
-
-**Yusuf_ — 09/06/2022**
-
-Created sample login page and trying to fix firebase authentication errors
-
-**Yusuf_ — 09/07/2022**
-
-Finished login page with flutter dependency errors were a pain
-
-**Mikhail — 09/07/2022**
-
-Creating a Java project for the app due to issue encountered from flutter
-
-**Zainab Manack — 09/07/2022**
-
-Working on homepage setup
-
-**Fatima - 09/07/2022**
-
-Compiled all scrum meetings and works on user stories
-
-**mzaidally - 09/07/2022**
-
-Worked on java android studio back up plan
-
-**Ibrahim - 09/07/2022**
-
-Polished and commented code
-
-**Yusuf_ — 09/09/2022**
-
-Finished login page on android in java and commented code
-
-**Mikhail — 09/09/2022**
-
-Edited register UI and commented code in java
-
-**Zainab Manack — 09/09/2022**
-
-Edite homepage UI and edited task on taiga
-
-**Fatima - 09/09/2022**
-
-Made upload to GitHub and completed documentation 
-
-**mzaidally - 09/09/2022**
-
-Worked on java android studio back up plan further and almost completed it
-
-**Ibrahim - 09/09/2022**
-
-Continued to polish and comment code. Made an upload to GitHub
-
-**Mikhail — 09/10/2022**
-
-Uploaded final code for User.java file with polish. All of my work was completed
-
-**Zainab Manack — 09/10/2022**
-
-Worked on navigation bar for next sprint as all my responsibilities were accounted for.
-
-**Aashna — 09/10/2022**
-
-Final upload of testing files and finalised taiga user stories.
-
-**Aaqib — 09/10/2022**
-
-Created new and final release on GitHub
-
-**Fatima - 09/10/2022**
-
-Finished all documentation and uploaded some login test files
-
-**mzaidally - 09/10/2022**
-
-Worked on understanding responsibilities for sprint 2
-
-**Ibrahim - 09/10/2022**
-
-Corrected an error for home page and made final upload
-
+The application should be scalable in order to support many users
+It must be able to support many users simultaneously
 
