@@ -63,32 +63,59 @@ The system is offline
 
 ***
 
-|Use Case Name   |Landing Home Page|
+|Use Case Name   |Navigation Bar|
 |----------------|----------|
 |Initiating Actor|User|
 |Triggering Event|User desires use the platforms services|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
-|Postconditions  |-The user's will have access to either the teacher or student view <br /> -The user will be able to use the platforms services in either view|
+|Postconditions  |-The user's will have access to all pages in application <br /> -The user will be able to use the platforms services|
 
 **Brief Description**
 
-The user is prompted to between proceeding as a teacher or a student. The decide upon which to proceed as and press the corresponding button, it gets validated and the user is successfully redirected to the homepage of either view.
+The user has access to the navigation bar where they can then subsequently choose which page they would like to proceed to.
 
 **Basic Flow**
 
-User presses the button of which they choose to proceed as (teacher or student)
+User presses the button in nav bar of which they choose to proceed to
 The system validates the clicked button
-The user is redirected to the homepage of the view that they have selected
+The user is redirected to the page they have selected
 
 **Exceptions:**
 
-The user does not choose to proceed as either.
+The user does not choose a button and thus stays on the default homepage.
 
 The system is offline
 
 **Use Case Diagram:**
 
-![LandingHomePage](https://user-images.githubusercontent.com/93796656/167355785-4a6bac78-7edc-4765-9289-799c29b56916.png)
+![NavBar drawio](https://user-images.githubusercontent.com/93796656/188819993-105f795d-024e-474b-831e-af1b02697567.png)
 
 ***
 
+|Use Case Name   |Account Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all account page functionality <br /> -The user will be able to use the account pages services and view all account specific information|
+
+**Brief Description**
+
+The user has access to the account page which has varying functionality such as viewing information as well as creating or updating a bio description.
+
+**Basic Flow**
+
+User can view all account information
+The user can view their bio if they have one, if they don't they can create a new one which will be stored and displayed. If they wish to update an existing bio they can do that which will override the previous one and the new one will be displayed going forward.
+
+**Exceptions:**
+
+The user does not choose to be on the account page
+
+The system is offline
+
+**Use Case Diagram:**
+
+![AccountPage drawio](https://user-images.githubusercontent.com/93796656/188820704-25a3a092-5427-4b79-bfeb-2329793a8681.png)
+
+***
