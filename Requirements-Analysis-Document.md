@@ -1,18 +1,17 @@
 # Purpose, Audience and Scope
 
-Online Learning Platforms have become increasingly popular. At this moment, online learning is becoming a huge catalyser for people and companies to help the adoption of this rapid change in the world. A big challenge is upon learners as they do not know where to put their efforts. With so man online platforms and even more courses it is difficult for users to truly know what to do. We strive to solve the challenges for both students and teachers. An interactive application with extreme legibility and credibility is what the general public needs and thus it is what we will provide. Our application sets out to maximise productivity and reduce frustration and burn-out. An architectural style (or architectural pattern) is a general, reusable solution to a commonly occurring problem in software architecture within a given context.
+Social Media Platforms have become increasingly popular. At this moment, social media is becoming a huge catalyser for people world-wide. A big challenge lies in the inability and authenticity within many mainstream apps. With so many social platforms, and even more influencers, it is difficult for users to truly know what to do. We strive to solve the challenges for all. An interactive application with extreme legibility and credibility is what the general public needs and thus it is what we will provide. Our application sets out to maximise productivity and reduce frustration. An architectural style (or architectural pattern) is a general, reusable solution to a commonly occurring problem in software architecture within a given context.
 In out given application we have a client-server architectural style.
 
 # Overview
 
-Since the use of Online Learning Platforms has increased drastically in the past 2 years alone, teachers and students alike commonly struggle with online learning platforms at their disposal. Here is where we come in! With our web-based application, here are a few of the high level functionalities users will have at their disposal:
+Since the use of Social Media Platforms have increased drastically in the past 10 years alone, teenagers and adults alike commonly are constant searching for a new outlet and this will prove to be one. Here is where we come in! With our web-based application, here are a few of the high level functionalities users will have at their disposal:
 
-* Create (teacher) and subscribe to (student) online courses 
-* Upload resources to a course which are split up by topics (e.g. slides, videos, etc.) (teacher) 
-* Rate and comment on a course (student)
-* Run quizzes for a course as well as instantiate a marking process (teacher)
-* Ask and answer questions on a forum
-* Send notifications to students (teacher) 
+* Being able to create and account and find accounts belonging to friends/brands/influencers
+* Some sort of follower/friend system
+* Some sort of chat system
+* Being able to make posts, set a status, etc.
+* etc.
  
 # High Level Functional and Non-Functional Requirements
 
@@ -26,36 +25,13 @@ All users will have the ability to:
 
 * Register a new account
 * Login to their existing account if they provide authenticated login details
-* Access to a landing homepage to choose between student and teacher view
-* The ability to change between student and teacher view
-* Upload a profile picture
+* Create new password if forgotten
+* Validate email before first login
+* Access to a landing homepage
+* Access to profile page
+* Create a bio and view user details on profile page
+* Access to navigation bar to switch between pages
 * Logout
-
-### Teacher-User Requirements
-
-Teachers will have the ability to:
-
-* Have a homepage with their relevant details and functionality
-* Create a course with a name, description, category and an image upload
-* View all courses created by user as a list
-* Create topics for courses created by uses
-* Upload resources (pdfs and videos) for specific course topics
-* View all already uploaded resources for all course topics
-* Have a singular page for each course with relevant information (from list view)
-* View account page and change over to student view
-
-### Student-User Requirements
-
-Students will have the ability to: 
-
-* Have a homepage with their relevant details and functionality
-* Have a homepage that displays all courses available from teachers. This can be filtered by category
-* When a course is clicked on in the home page, a pop-up is rendered will additional information on said course.
-* Student can subscribe to courses and view all their subscriptions
-* Student can view topics within a course they are subscribed to
-* Student can view all resources for subscribed to courses
-* Students can download all resources available to them
-* View account page and change over to teacher view
 
 ### System Requirements
 
