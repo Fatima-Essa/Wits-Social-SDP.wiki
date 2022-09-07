@@ -257,8 +257,11 @@ Worked on understanding responsibilities for sprint 2
 Corrected an error for home page and made final upload
 
 [Sprint 1 - Planning.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9502762/Sprint.1.-.Planning.pdf)
+
 [Sprint 1 - Sprint Review.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9502765/Sprint.1.-.Sprint.Review.pdf)
+
 [Sprint 1 - Retrospective.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9502764/Sprint.1.-.Retrospective.pdf)
+
 [Sprint 1 - Backlog Refinement.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9502770/Sprint.1.-.Backlog.Refinement.pdf)
 
 
