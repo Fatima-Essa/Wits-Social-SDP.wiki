@@ -15,4 +15,12 @@
 |11. As authenticated user I should be able to create a bio for my account via my account page so that I can have an account/user description that will later be displayed to other users.|Given that a logged in user is on their account page and wished to add a bio description when the user create the bio or updates an existing bio via their account page it should then be saved, stored and displayed.|
 |12. As authenticated, logged in user I should be able to logout of my account via my account page so that I am no longer logged into the application.|Given that a logged in user is on their account page and wishes to logout, when the user logs out then they should be redirected to the login page.|
 
-## Sprint 1 User Acceptance Criteria
+## Sprint 2 User Acceptance Criteria
+
+|User Stories|User Acceptance Criteria|
+|--------|---------|
+|1.||
+|1.||
+|1.||
+|1.||
+|1.||
