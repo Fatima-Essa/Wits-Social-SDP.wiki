@@ -307,3 +307,11 @@ Worked on test cases with Zainab
 **Ibrahim - 09/05/2022**
 
 Helped finish verify email feature with Mikhail and Yusuf
+
+[Sprint 2 - Planning.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9640928/Sprint.2.-.Planning.pdf)
+
+[Sprint 2 - Sprint Review.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9640930/Sprint.2.-.Sprint.Review.pdf)
+
+[Sprint 2 - Backlog Refinement.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9640931/Sprint.2.-.Backlog.Refinement.pdf)
+
+[Sprint 2 - Retrospective.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9640933/Sprint.2.-.Retrospective.pdf)
