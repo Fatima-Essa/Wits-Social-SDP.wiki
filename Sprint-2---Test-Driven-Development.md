@@ -19,11 +19,13 @@
 
 |User Stories|User Acceptance Criteria|
 |--------|---------|
-|1.||
-|2.||
-|3.||
-|4.||
-|5.||
-|1.||
-|1.||
-|1.||
+|1. As an authenticated logged in use I should be able to upload a post consisting of an image and caption to my account so other users may view(and interact with) and so that it is visible on my account page.||
+|2. As an authenticated logged in user I should be able to comment on my own posts as well as posts of others so that others users can view my comments and I can interact with various users.||
+|3. As an authenticated logged in user I should be able to like my own posts as well as posts of others so that others users can gain likes upon their posts.||
+|4. As an authenticated logged in user I should be able to view all posts on my homepage so that I can view and interact with them.||
+|5. As an authenticated logged in user I should have users suggested to me upon the homepage so that I can view their profiles and possibly follow them.||
+|6. As an authenticated logged in user I should be able to view other users profile pages so that I can follow accounts, view their posts and interact with them.||
+|7. As an authenticated user, I should be able to follow other authenticated users so that I can interact with them as well as view, comment and like their posts||
+|8. As an authenticated logged in use I should be able to upload a profile picture to my account so that it add extra description and other users can see my pictures.||
+|9. As an authenticated logged in use with an already uploaded and existing profile picture, I should be able to upload a new profile picture to my account so that it is is now displayed as my current profile picture.||
+|10. As an authenticated logged in user I should be able to view my profile page with all my posts being viewable and the amount of followers and following I have so that I can know all information about my social media profile.||
