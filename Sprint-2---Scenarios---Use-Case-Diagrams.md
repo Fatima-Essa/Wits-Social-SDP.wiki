@@ -92,21 +92,25 @@ The system is offline
 
 ***
 
-|Use Case Name   |Account Page|
+|Use Case Name   |Account Profile Page|
 |----------------|----------|
 |Initiating Actor|User|
-|Triggering Event|User desires use the platforms services|
+|Triggering Event|User desires to view account page and all relevant information to the account|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
 |Postconditions  |-The user's will have access to all account page functionality <br /> -The user will be able to use the account pages services and view all account specific information|
 
 **Brief Description**
 
-The user has access to the account page which has varying functionality such as viewing information as well as creating or updating a bio description.
+The user has access to the account page which has varying functionality such as viewing information such as the amount of following and followers, the users post and the ability to create/update the users profile pic.
 
 **Basic Flow**
 
-User can view all account information
-The user can view their bio if they have one, if they don't they can create a new one which will be stored and displayed. If they wish to update an existing bio they can do that which will override the previous one and the new one will be displayed going forward.
+User goes to account profile page via nav bar.
+User can view all account information.
+The user can view default bio.
+The user can view the amount of following and followers they have.
+User can view their posts and then interact with them.
+The user upload a profile pic, view an existing profile pic, or update to a new profile pic.
 
 **Exceptions:**
 
@@ -116,6 +120,66 @@ The system is offline
 
 **Use Case Diagram:**
 
-![AccountPage drawio](https://user-images.githubusercontent.com/93796656/188820704-25a3a092-5427-4b79-bfeb-2329793a8681.png)
+![AccountPage drawio](https://user-images.githubusercontent.com/93796656/192211027-f1f58a9f-8d0e-4681-bef8-77a91fd8d651.png)
 
 ***
+
+|Use Case Name   |Add Post Pop-up Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to create a post|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will be able to create a post from this page <br /> -The user will be able cancel the request if they like|
+
+**Brief Description**
+
+The user has access to the post pop-up which has the single functionality of creating a post which contains an image and a caption.
+
+**Basic Flow**
+
+User navigates to pop-up via nav-bar
+User can create a post
+
+**Exceptions:**
+
+The user does not choose to create a post
+
+The system is offline
+
+**Use Case Diagram:**
+
+![PostPop-Up drawio](https://user-images.githubusercontent.com/93796656/192212113-6e5655ab-3f6a-4a0c-a6d4-3a513cd63cf0.png)
+
+***
+
+|Use Case Name   |Homepage|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the homepage|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all homepage functionality <br /> -The user will be able to use the homepages services and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the homepage which has varying functionality. The functionality starts at viewing all posts which a user can inter act with. It then allows the user to view other suggested users and their accounts. This enables the following/unfollowing functionality
+
+**Basic Flow**
+
+User goes to homepage via nav-bar
+User can view all posts and interact with them
+User can view suggested users
+User can view other users profile pages 
+User can follow/unfollow these account via profile page as well as view their profile specific information.
+
+**Exceptions:**
+
+The user does not choose to be on the homepage
+
+The system is offline
+
+**Use Case Diagram:**
+
+![Homepage drawio](https://user-images.githubusercontent.com/93796656/192213547-09930ed4-8f4a-47df-bfce-6c5ac30e1128.png)
+
+***
+
