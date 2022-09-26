@@ -7,3 +7,13 @@ The following is a list of initial high-level requirements as specified by the c
 * **Forgot Password** - If a user is already register but has forgotten their password, the user should be able to reset password via an email sent to them
 * **Profile Page** - Once logged-in or registered the user will be transferred to the profile page. Here a user should be able to fire their account information
 * **Logout** - The ability for a user to logout of their account
+
+The following is a list of initial high-level requirements as specified by the client for the product by the end of the second sprint:
+
+6 functional User Stories - Profile Picture, Change Profile Picture, Post, Like Posts, Comment on Posts and Follow Users 
+* **Profile Picture** - The ability for a user to upload a profile picture. They should be able now see their set profile picture.
+* **Change Profile Picture** - If a user has already uploaded a profile picture previously, they should now be able update it to a new one. hey should be able now see their newly set and updated profile picture.
+* **Post** - Once user is successfully authenticated and logged in they should be able to post an image with a caption. This post should be viewable where applicable.
+* **Like Posts** - All users should be able to like existing posts.
+* **Comment on Posts** - All users should be able to comment on existing posts.
+* **Follow Users** - The ability for a user to follow other existing accounts, and be followed.
