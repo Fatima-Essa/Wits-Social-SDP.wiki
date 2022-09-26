@@ -15,3 +15,5 @@ On the registration page the user can enter their details and click the register
 ### Homepage
 
 ### Post Pop-up
+
+![PostPop-Up](https://user-images.githubusercontent.com/93796656/192206167-43e9b248-efa6-44b5-be59-b5e439c96d07.png)
