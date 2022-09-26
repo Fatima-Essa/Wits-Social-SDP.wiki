@@ -12,6 +12,8 @@ On the registration page the user can enter their details and click the register
 
 ### Profile Page
 
+![ProfilePage](https://user-images.githubusercontent.com/93796656/192207165-52c53f07-63c7-46a4-9650-312463630d47.png)
+
 ### Homepage
 
 ### Post Pop-up
