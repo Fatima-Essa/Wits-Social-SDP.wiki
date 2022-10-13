@@ -34,11 +34,11 @@
 
 |User Stories|User Acceptance Criteria|
 |--------|---------|
-|1. ||
-|2. ||
-|3. ||
-|4. ||
-|5. ||
-|6. ||
-|7. ||
+|1. As an authenticated logged in user I should be able to to view who my followers and who others follower are are so that I know who follows me and other users.||
+|2. As an authenticated logged in user I should be able to to view who I follow and who others follow so that I know who I follow and who follow who.||
+|3. As an authenticated logged in user I should be able to view all public users posts so that others I can view and interact with posts from people besides my followers.||
+|4. As an authenticated logged in user I should be able to change my bio so that it will be different than the default.||
+|5. As an authenticated logged in user I should be able to change my full name so that it will change to my newly preferred name and be displayed in the profile page.||
+|6. As an authenticated logged in user I should be able to save posts that I view so that I can view it later under my saved posts for future reference.||
+|7. As an authenticated logged in user I should be able to view my saved posts so that I can see all the posts that I have previously saved or my viewing.||
 
