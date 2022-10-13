@@ -3,7 +3,7 @@ Furthermore, this Users table is then linked to 3 other tables via the userID.
 The 4 tables being for bio, posts, profile pictures and saved posts.
 1. The Bio table stored the default bio as well as links it to the user allowing for future implementation of changing the bio.
 
-2.The ProfilePicture table stored the uri for selected profile pic allowing for it to be displayed and/or changed.
+2. The ProfilePicture table stored the uri for selected profile pic allowing for it to be displayed and/or changed.
 
 3. The Posts table stored all the data required for a user post as well as its relent interactions. It store the images uri, the caption, the amount of likes and all comments on a specific post.
 
