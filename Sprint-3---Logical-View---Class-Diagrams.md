@@ -9,5 +9,6 @@ The 4 tables being for bio, posts, profile pictures and saved posts.
 
 4. The SavedPosts table stored all the data in regards to a users saved posts. It stores the users ID and the saved posts ID. This is then linked to the posts table where the relevant posts information can be read and retrieved.
 
+
 ![Class Diagram drawio](https://user-images.githubusercontent.com/93796656/195540982-9b515419-4538-4a5b-ba03-4e044fa12255.png)
 
