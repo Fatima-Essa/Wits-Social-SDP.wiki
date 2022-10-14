@@ -110,6 +110,7 @@ User can view all account information.
 The user can view default bio.
 The user can view the amount of following and followers they have.
 User can view their posts and then interact with them.
+User can view who follows them and who they follow.
 The user upload a profile pic, view an existing profile pic, or update to a new profile pic.
 
 **Exceptions:**
@@ -120,7 +121,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![AccountPage drawio](https://user-images.githubusercontent.com/93796656/192211027-f1f58a9f-8d0e-4681-bef8-77a91fd8d651.png)
+![AccountPage drawio](https://user-images.githubusercontent.com/93796656/195882610-b193252c-98e7-4cbe-b08e-634235ffc515.png)
 
 ***
 
@@ -170,6 +171,7 @@ User can view all posts and interact with them
 User can view suggested users
 User can view other users profile pages 
 User can follow/unfollow these account via profile page as well as view their profile specific information.
+User can save posts at the click of a bookmark button.
 
 **Exceptions:**
 
@@ -182,3 +184,97 @@ The system is offline
 ![Homepage drawio](https://user-images.githubusercontent.com/93796656/192213547-09930ed4-8f4a-47df-bfce-6c5ac30e1128.png)
 
 ***
+
+|Use Case Name   |Explore Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the explore page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all explore page functionality <br /> -The user will be able to use the explore pages functionality and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the explore page which has varying functionality. The functionality starts at viewing all posts which a user can interact with.
+
+**Basic Flow**
+
+User goes to explore page via nav-bar
+User can view all posts on the entire platform and interact with them
+
+**Exceptions:**
+
+The user does not choose to be on the explore page
+
+The system is offline
+
+**Use Case Diagram:**
+
+![ExplorePagedrawio](https://user-images.githubusercontent.com/93796656/195883366-2970320f-3ac5-4513-839b-ff3d4d689389.png)
+
+***
+
+|Use Case Name   |Saved Posts Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the explore page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all saved posts <br /> -The user will be able to use the saved posts pages functionality and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the saved posts page which has varying functionality. The functionality starts at viewing all posts which a user has saved. Her the user can view/interact with their various saved posts
+
+**Basic Flow**
+
+User goes to saved posts via nav-bar
+User can view all saved posts and interact with them
+
+**Exceptions:**
+
+The user does not choose to be on the saved posts page
+
+The user does not have any saved posts
+
+The system is offline
+
+**Use Case Diagram:**
+
+![SavedPosts drawio](https://user-images.githubusercontent.com/93796656/195883955-32e42dcc-552f-4516-843c-257b4dbab74a.png)
+
+***
+
+|Use Case Name   |Settings Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the settings page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all settings page functionality <br /> -The user will be able to use the settings page functionality and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the settings page which has varying functionality. The 2 main purposes of the settings page is for the user to change their full name and their bio
+
+**Basic Flow**
+
+User goes to settings page under profile pic in nav-bar
+User can change their bio and full name on the settings page 
+
+**Exceptions:**
+
+The user does not choose to be on the settings page
+
+The system is offline
+
+**Use Case Diagram:**
+
+![SettingsPage drawio](https://user-images.githubusercontent.com/93796656/195884832-b9a2b0bc-6267-4c41-b89e-0d4a4042f870.png)
+
+***
+
+
+
+
+
+
+
+
