@@ -40,3 +40,9 @@ This page is rendered to allow users to view the posts that they have saved. Thi
 This page is rendered to allow users to change their bio and their full name.
 
 ![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
+
+### Explore Page
+
+This page is rendered to allow users view all posts from all public users.
+
+![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
