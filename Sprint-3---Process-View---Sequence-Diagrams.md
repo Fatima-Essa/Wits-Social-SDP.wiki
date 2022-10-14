@@ -12,18 +12,31 @@ On the registration page the user can enter their details and click the register
 
 ### Profile Page
 
-Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts.
+Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts. Users can also view who are their followers/following.
 
-![ProfilePage](https://user-images.githubusercontent.com/93796656/192207165-52c53f07-63c7-46a4-9650-312463630d47.png)
+![ProfilePage](https://user-images.githubusercontent.com/93796656/195863833-6ab5c890-7849-4ac8-9ecb-ac013d9ffe00.png)
 
 ### Homepage
 
 On the homepage users are able to interact will all posts as much as they'd like. Users can also view other users profiles to follow them and view the rest of their account relevant information.
 
-![HomePage](https://user-images.githubusercontent.com/93796656/192208892-e3fe8a79-189a-4628-8ec3-3fa9250122da.png)
+![HomePage](https://user-images.githubusercontent.com/93796656/195862682-c02f4a02-c6cb-4094-ad9b-90da8aa378a2.png)
+
 
 ### Post Pop-up
 
 This pop-up is rendered to allow users to create posts with captions. This method can be invoked multiple times.
 
 ![PostPop-Up](https://user-images.githubusercontent.com/93796656/192206167-43e9b248-efa6-44b5-be59-b5e439c96d07.png)
+
+### Saved Posts Page
+
+This page is rendered to allow users to view the posts that they have saved. This method can be invoked multiple times.
+
+![SavedPostsPage](https://user-images.githubusercontent.com/93796656/195862193-9896c0b1-309c-4e7a-aa9a-3847bb6313c9.png)
+
+### Settings Page
+
+This page is rendered to allow users to change their bio and their full name.
+
+![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
