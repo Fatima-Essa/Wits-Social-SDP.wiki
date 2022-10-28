@@ -46,9 +46,9 @@
 
 |User Stories|User Acceptance Criteria|
 |--------|---------|
-|1. ||
-|2. ||
-|3. ||
-|4. ||
-|5. ||
-|6. ||
+|1. As an authenticated logged in use I should be able to upload a post consisting of words only (aka a tweet) to my account so other users may view(and interact with) and so that it is visible on my account page.||
+|2. As an authenticated logged in user I should be able to view all tweets on my tweet homepage so that I can view and interact with them.||
+|3. As an authenticated logged in user I should be able to comment on my own tweets as well as tweets of others so that others users can view my comments and I can interact with various users.||
+|4. As an authenticated logged in user I should be able to like my own tweets as well as tweets of others so that others users can gain likes upon their tweets.||
+|5. As an authenticated logged in user I should be able to change the background colour of the posts homepage so that I can have an aesthetic background of my choosing.||
+|6. As an authenticated logged in user I should be able to communicate with the built-in Wits Social Helper Bot so that I can ask any questions and get help with using the application.||
