@@ -18,10 +18,9 @@ Here users can view the amount of followers they have obtained and the amount th
 
 ### Homepage
 
-On the homepage users are able to interact will all posts as much as they'd like. Users can also view other users profiles to follow them and view the rest of their account relevant information.
+On the homepage users are able to interact will all posts as much as they'd like. Users can also view other users profiles to follow them and view the rest of their account relevant information. Finally, users are able to select and change the background colour of the posts homepage.
 
-![HomePage](https://user-images.githubusercontent.com/93796656/195862682-c02f4a02-c6cb-4094-ad9b-90da8aa378a2.png)
-
+![HomePage](https://user-images.githubusercontent.com/93796656/198611582-bbf12c45-9de7-4389-bdc3-4fb8f4c80d9b.png)
 
 ### Post Pop-up
 
@@ -46,3 +45,22 @@ This page is rendered to allow users to change their bio and their full name.
 This page is rendered to allow users view all posts from all public users.
 
 ![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
+
+### Tweet Homepage
+
+On the tweet homepage users are able to interact will all posts as much as they'd like. Users can also view other users profiles to follow them and view the rest of their account relevant information. Another set of functionality is the suggested users functionality.
+
+![Tweet HomePage](https://user-images.githubusercontent.com/93796656/198613493-191e23b8-abc0-4fca-a150-83297fefbed9.png)
+
+### Post Tweet Pop-up
+
+This pop-up is rendered to allow users to create tweets. This method can be invoked multiple times.
+
+![PostTweetPop-Up](https://user-images.githubusercontent.com/93796656/198607314-063383e6-a00c-4bf2-bc00-33dd12e7625f.png)
+
+### Wits Social Helper Bot
+
+This pop-up is rendered to allow users to have access to an AI helper that they can converse with. This will allow users to access help and navigate the application better. This method can be invoked multiple times.
+
+![HelperBot](https://user-images.githubusercontent.com/93796656/198609567-8906d067-ff40-4c21-9177-11a62fa08058.png)
+
