@@ -11,4 +11,5 @@ The 5 tables being for bio, posts, quacks/tweets, profile pictures and saved pos
 
 5. The SavedPosts table stored all the data in regards to a users saved posts. It stores the users ID and the saved posts ID. This is then linked to the posts table where the relevant posts information can be read and retrieved.
 
+![Class Diagram drawio](https://user-images.githubusercontent.com/93796656/198596262-e03394a4-c500-4b64-bf72-1b52ea8ab8be.png)
 
