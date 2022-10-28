@@ -172,6 +172,7 @@ User can view suggested users
 User can view other users profile pages 
 User can follow/unfollow these account via profile page as well as view their profile specific information.
 User can save posts at the click of a bookmark button.
+Users can change the background of the page to their desired colour.
 
 **Exceptions:**
 
@@ -181,7 +182,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![Homepage drawio](https://user-images.githubusercontent.com/93796656/192213547-09930ed4-8f4a-47df-bfce-6c5ac30e1128.png)
+![Homepage drawio](https://user-images.githubusercontent.com/93796656/198653317-f6313799-f965-40dd-8be4-2f6d193a420a.png)
 
 ***
 
@@ -268,5 +269,93 @@ The system is offline
 **Use Case Diagram:**
 
 ![SettingsPage drawio](https://user-images.githubusercontent.com/93796656/195884832-b9a2b0bc-6267-4c41-b89e-0d4a4042f870.png)
+
+***
+
+|Use Case Name   |Add Tweet Pop-up Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires to create a tweet|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will be able to create a tweet from this page <br /> -The user will be able cancel the request if they like|
+
+**Brief Description**
+
+The user has access to the post tweet pop-up which has the single functionality of creating a tweet which contains an string of user selected characters.
+
+**Basic Flow**
+
+User navigates to pop-up via nav-bar
+User can create a tweet
+
+**Exceptions:**
+
+The user does not choose to create a tweet
+
+The system is offline
+
+**Use Case Diagram:**
+
+![TweetPostPop-Up drawio](https://user-images.githubusercontent.com/93796656/198648675-3d824f06-3170-43c3-899d-c00793f7f213.png)
+
+***
+
+|Use Case Name   |Tweet Homepage|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the tweet homepage|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all tweet homepage functionality <br /> -The user will be able to use the tweet homepages services and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the homepage which has varying functionality. The functionality starts at viewing all tweets which a user can inter act with. It then allows the user to view other suggested users and their accounts. This enables the following/unfollowing functionality
+
+**Basic Flow**
+
+User goes to tweet homepage via nav-bar
+User can view all tweets and interact with them
+User can view suggested users
+User can view other users profile pages 
+User can follow/unfollow these account via profile page as well as view their profile specific information.
+
+**Exceptions:**
+
+The user does not choose to be on the tweet homepage
+
+The system is offline
+
+**Use Case Diagram:**
+
+![TweetHomepage drawio](https://user-images.githubusercontent.com/93796656/198654821-6056a44a-e26a-44df-ac9d-24fa382f3797.png)
+
+***
+
+|Use Case Name   |Wits Social Helper Bot|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the Wits Social Helper Bot.|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all helper bot<br /> -The user will be able to interact with the helper bot.|
+
+**Brief Description**
+
+The user has access to the helper bot which has one main functionality. It's functionality lies in its ability to respond to users queries, questions and remarks. The helper bot is there to allow user to navigate smoothly through the app and get assistance when stuck. The helper bot uses AI to generate responses custom made to the users inquiries and has all information relevant to the application.
+
+**Basic Flow**
+
+User goes to helper bot page via nav-bar
+User can message and interact with helper bot
+User will receive responses and solutions to issues from AI helper bot.
+
+**Exceptions:**
+
+The user does not choose to be on the helper bot page.
+
+The system is offline
+
+**Use Case Diagram:**
+
+![WitsSocialHelperBot drawio](https://user-images.githubusercontent.com/93796656/198660207-845e1686-f195-443d-9de5-422dfd43ff1c.png)
 
 ***
