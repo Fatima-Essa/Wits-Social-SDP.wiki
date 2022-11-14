@@ -2,167 +2,167 @@ Daily Scrum Meetings were done via discord. All text below if from said platform
 
 **mzaidally — 09/21/2022**
 
-Worked on profile pic upload
+Worked on change bio
 
 **Zainab Manack — 09/21/2022**
 
-Watched tutorial on how to user Firestone for pictures
+Worked on UI for settings
 
 **Ibrahim — 09/21/2022**
 
-Worked on issues from last sprint
+Worked on saved post functionality
 
 **Yusuf_ — 09/21/2022**
 
-Polished up code from last sprint to have a better basis for this sprint
+Helped with save post
 
 **Mikhail — 09/21/2022**
 
-Helped how polish code. Waiting for sprint planning to determine what to do.
+Worked on change bio with MZaid
 
 **Fatima — 09/21/2022**
 
-Set up meeting with tutor for updated sprint planning.
+Finalised client requirements
 
 **Yusuf_ — 09/22/2022**
 
-Polished UI as it was poor last sprint
+Read through client requirements to see what would be possible.
 
 **Ibrahim — 09/22/2022**
 
-Worked on changing profile pic functionality
+Worked on showing all posts to a user
 
 **Zainab Manack — 09/22/2022**
 
-Started with test cases
+Helped Ibrahim implement show posts
 
 **Mikhail —  09/22/2022**
 
-Worked on creating posts.
+Worked on displaying all posts.
 
 **mzaidally —  09/22/2022**
 
-Pushed code for profile pic to GitHub 
+Continued with update bio
 
 **Fatima —  09/22/2022**
 
-Reconciled meeting minutes and edited CI workflow
+Fixed some test case issues
 
 **Yusuf_ —  09/23/2022**
 
-Encountered issues with changing profile pic, reverted back and started again
+Found database bug with change bio. working on bug
 
 **Ibrahim —  09/23/2022**
 
-Changed colour scheme to meet tutors requirements
+Altered UI for change bio
 
 **Zainab Manack —  09/23/2022**
 
-Continued on with test cases
+Tried to implement view followers
 
 **Mikhail —  09/23/2022**
 
-Made a logo for application and got feedback. Collaborated with Mzaid to work on firebase.
+Worked on view followers
 
 **mzaidally —  09/23/2022**
 
-Collaborated with Mikhail on Firebase.
+Helped with view following
 
 **Fatima —  09/23/2022**
 
-Worked on profile page for other users.
+Worked on UI for view followers/following
 
 **Yusuf_ —  09/26/2022**
 
-Pushed code to GitHub and started a new task
+Fixed bug.
 
 **Mikhail — 09/26/2022**
 
-Worked on suggested user functionality
+Helped Yusuf fix bug
 
 **Zainab Manack — 09/26/2022**
 
-Watched YouTube videos on why my test cases are failing
+Tried fixing swiper problem in test cases
 
 **Fatima - 09/26/2022**
 
-Worked on UI design for nav bar
+Helped with fixing swiper problem
 
 **mzaidally - 09/26/2022**
 
-Created new functionality for following users
+Created new functionality for viewing followers
 
 **Ibrahim - 09/26/2022**
 
-Created project rough outline to get a better understanding for documentation
+Helped MZaid with viewing followers
 
 **Yusuf_ — 09/27/2022**
 
-Pushed code for suggested users to GitHub 
+Cleaned database
 
 **mzaidally — 09/27/2022**
 
-Database rules were unstable and unsafe so I changed them
+Commented code
 
 **Fatima — 09/27/2022**
 
-Started on documentation 
+Updated Documentation
 
 **Zainab Manack — 09/27/2022**
 
-Created user stories in taiga
+Updated Taiga tasks for everyone
 
 **Mikhail — 09/27/2022**
 
-Added functionality for explore page
+Continued working on saved posts
 
 **Ibrahim — 09/27/2022**
 
-Had a bug and fixed it
+Found bug in saved posts code, fixed it.
 
 **Fatima — 09/28/2022**
 
-Set up taiga tasks and assignments
+Worked on diagrams
 
 **Yusuf_ — 09/28/2022**
 
-Worked on register bug
+Worked on testing bio
 
 **Zainab Manack — 09/28/2022**
 
-Worked on test cases
+Test cases still not working properly. Stopped with that and helped with save posts.
 
 **Mikhail — 09/28/2022**
 
-Worked on homepage front end
+Finished save posts
 
 **mzaidally — 09/28/2022**
 
-Worked on profile page front-end 
+Commented code for save posts
 
 **Ibrahim — 09/28/2022**
 
-Helped work with polishing of code
+Worked on change full name
 
 **mzaidally — 09/29/2022**
 
-Stressful day working on the project at campus but made a lot of headway
+Looked at changing full name
 
 **Fatima — 09/29/2022**
 
-Continued working on documentation
+Sorted out github issue
 
 **Yusuf_ — 09/29/2022**
 
-Worked on finalising code and fixing bugs
+Finished changing full name functionality
 
 **Zainab Manack — 09/29/2022**
 
-Tried creating editing nabber, did not work
+Tested change full name
 
 **Mikhail — 09/29/2022**
 
-Pushed finalised portion of code
+Pushed all my code to github
 
 **Ibrahim — 09/29/2022**
 
@@ -170,87 +170,87 @@ Commented my code
 
 **Fatima — 09/29/2022**
 
-Pushed code to GitHub and worked on test cases
+Worked on UI
 
 **mzaidally — 09/29/2022**
 
-On the verge of finishing this sprints requirements
+Working on polish requirement
 
 **Zainab Manack — 09/29/2022**
 
-Continued working on test cases
+Cleaned up my code and pushed to github
 
 **Fatima — 09/29/2022**
 
-Worked on requirements documentation as well as meeting minutes and fixing UI 
+Working on polish
 
 **Ibrahim - 09/29/2022**
 
-Encountered some import errors so plan on fixing
+Fixing bugs in log
 
 **Mikhail - 09/29/2022**
 
-Encountered some import errors with swiper, fixed it and uploaded code 
+Fixing log bugs
 
 **Yusuf_ - 09/29/2022**
 
-Finalised main functionality for posts
+Removing testing values from database
 
 **Yusuf_ —  09/30/2022**
 
-Pushed code to GitHub and started a new task
+Worked on viewing saved posts
 
 **Mikhail — 09/30/2022**
 
-Worked on suggested user functionality
+Helped with viewing saved posts
 
 **Zainab Manack — 09/30/2022**
 
-Watched YouTube videos on why my test cases are failing
+Worked on test cases
 
 **Fatima - 09/30/2022**
 
-Worked on UI design for nav bar
+Helped with viewing saved posts
 
 **mzaidally - 09/30/2022**
 
-Created new functionality for following users
+Fixed UI issues
 
 **Ibrahim - 09/30/2022**
 
-Created project rough outline to get a better understanding for documentation
+Researched social media bot
 
 **Yusuf_ — 10/03/2022**
 
-Pushed code for suggested users to GitHub 
+Opened pull request on github 
 
 **mzaidally — 10/03/2022**
 
-Database rules were unstable and unsafe so I changed them
+Tested app deployment
 
 **Fatima — 10/03/2022**
 
-Started on documentation 
+Updated documentation
 
 **Zainab Manack — 10/03/2022**
 
-Created user stories in taiga
+Updated diagrams
 
 **Mikhail — 10/03/2022**
 
-Added functionality for explore page
+Commented code
 
 **Ibrahim — 10/03/2022**
 
-Had a bug and fixed it
+Started working on bot
 
 **Fatima — 10/04/2022**
 
-Set up taiga tasks and assignments
+Worked on taiga
 
 **Yusuf_ — 10/04/2022**
 
-Worked on register bug
+Working on bot
 
 **Zainab Manack — 10/04/2022**
 
@@ -258,67 +258,67 @@ Worked on test cases
 
 **Mikhail — 10/04/2022**
 
-Worked on homepage front end
+Polished UI
 
 **mzaidally — 10/04/2022**
 
-Worked on profile page front-end 
+Fixed UI errors in app
 
 **Ibrahim — 10/04/2022**
 
-Helped work with polishing of code
+Helped work on app
 
 **mzaidally — 10/04/2022**
 
-Stressful day working on the project at campus but made a lot of headway
+Polished code and removed unnecessary comments
 
 **Fatima — 10/04/2022**
 
-Continued working on documentation
+Sorted out documentation
 
 **Yusuf_ — 10/05/2022**
 
-Worked on finalising code and fixing bugs
+Fixed bugs
 
 **Zainab Manack — 10/05/2022**
 
-Tried creating editing nabber, did not work
+Tried to understand bot testing
 
 **Mikhail — 10/05/2022**
 
-Pushed finalised portion of code
+Pushed my code to github
 
 **Ibrahim — 10/05/2022**
 
-Commented my code
+Working on bot, made some headway
 
 **Fatima — 10/05/2022**
 
-Pushed code to GitHub and worked on test cases
+Finding elements to add for polish
 
 **mzaidally — 10/05/2022**
 
-On the verge of finishing this sprints requirements
+Finalising sprint requirements
 
 **Zainab Manack — 10/06/2022**
 
-Continued working on test cases
+Test cases
 
 **Fatima — 10/06/2022**
 
-Worked on requirements documentation as well as meeting minutes and fixing UI 
+Worked on diagrams
 
 **Ibrahim - 10/06/2022**
 
-Encountered some import errors so plan on fixing
+Bot is nowhere near being implemented, still needs a lot of work
 
 **Mikhail - 10/06/2022**
 
-Encountered some import errors with swiper, fixed it and uploaded code 
+Working on bot
 
 **Yusuf_ - 10/06/2022**
 
-Finalised main functionality for posts
+Finalised functionality for viewing saved posts
 
 
 [Sprint 3 - Backlog Refinement.pdf](https://github.com/Fatima-Essa/Wits-Social-SDP/files/9772017/Sprint.3.-.Backlog.Refinement.pdf)
