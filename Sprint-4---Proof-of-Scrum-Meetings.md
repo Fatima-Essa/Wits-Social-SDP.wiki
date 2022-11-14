@@ -18,15 +18,15 @@ Worked on UI design for nav bar
 
 **mzaidally - 10/12/2022**
 
-Created new functionality for following users
+Fixed a bug in following users function
 
 **Ibrahim - 10/12/2022**
 
-Created project rough outline to get a better understanding for documentation
+Worked on integrating bot with existing code base
 
 **Yusuf_ — 10/12/2022**
 
-Pushed code for suggested users to GitHub 
+Helped fix user bug
 
 **mzaidally — 10/12/2022**
 
@@ -34,47 +34,47 @@ Database rules were unstable and unsafe so I changed them
 
 **Fatima — 10/12/2022**
 
-Started on documentation 
+Updated documentation to include new features
 
 **Zainab Manack — 10/12/2022**
 
-Created user stories in taiga
+Updated user stories in taiga
 
 **Mikhail — 10/13/2022**
 
-Added functionality for explore page
+Increased functionality for explore page
 
 **Ibrahim — 10/13/2022**
 
-Had a bug and fixed it
+Worked on adding tweet function
 
 **Fatima — 10/13/2022**
 
-Set up taiga tasks and assignments
+Identified database bug and researched how to fix it
 
 **Yusuf_ — 10/13/2022**
 
-Worked on register bug
+Worked on tweets
 
 **Zainab Manack — 10/13/2022**
 
-Worked on test cases
+Worked on test cases for followers & following
 
 **Mikhail — 10/13/2022**
 
-Worked on homepage front end
+Helped fix database bug
 
 **mzaidally — 10/13/2022**
 
-Worked on profile page front-end 
+Worked on tweets interface
 
 **Ibrahim — 10/13/2022**
 
-Helped work with polishing of code
+Improved tweet functionality
 
 **mzaidally — 10/14/2022**
 
-Stressful day working on the project at campus but made a lot of headway
+Continued tweet interface
 
 **Fatima — 10/14/2022**
 
@@ -82,15 +82,15 @@ Continued working on documentation
 
 **Yusuf_ — 10/14/2022**
 
-Worked on finalising code and fixing bugs
+Worked on  fixing bugs
 
 **Zainab Manack — 10/14/2022**
 
-Tried creating editing nabber, did not work
+Tried creating edit tweet, did not work
 
 **Mikhail — 10/14/2022**
 
-Pushed finalised portion of code
+Worked on connecting front-end and back-end for tweets
 
 **Ibrahim — 10/14/2022**
 
@@ -98,11 +98,11 @@ Commented my code
 
 **Fatima — 10/14/2022**
 
-Pushed code to GitHub and worked on test cases
+Pushed commented code to GitHub and worked on test cases
 
 **mzaidally — 10/14/2022**
 
-On the verge of finishing this sprints requirements
+Worked on deployment to app
 
 **Zainab Manack — 10/14/2022**
 
@@ -110,75 +110,75 @@ Continued working on test cases
 
 **Fatima — 10/14/2022**
 
-Worked on requirements documentation as well as meeting minutes and fixing UI 
+Worked on requirements documentation  
 
 **Ibrahim - 10/14/2022**
 
-Encountered some import errors so plan on fixing
+Worked on chatbot
 
 **Mikhail - 10/14/2022**
 
-Encountered some import errors with swiper, fixed it and uploaded code 
+Tried figuring out environment variables for chatbot
 
 **Yusuf_ - 10/14/2022**
 
-Finalised main functionality for posts
+Helped with environment variables for chatbot
 
 **Yusuf_ —  10/17/2022**
 
-Pushed code to GitHub and started a new task
+Finalised chatbot base code with Ibrahim and Mikhail
 
 **Mikhail — 10/17/2022**
 
-Worked on suggested user functionality
+Sorted out chatbot code
 
 **Zainab Manack — 10/17/2022**
 
-Watched YouTube videos on why my test cases are failing
+Tried to figure out chatbot testing
 
 **Fatima - 10/17/2022**
 
-Worked on UI design for nav bar
+Helped with chatbot testing
 
 **mzaidally - 10/17/2022**
 
-Created new functionality for following users
+Helped with chatbot testing
 
 **Ibrahim - 10/17/2022**
 
-Created project rough outline to get a better understanding for documentation
+Found problem with bot code that was affecting testing
 
 **Yusuf_ — 10/18/2022**
 
-Pushed code for suggested users to GitHub 
+Worked on environment variables 
 
 **mzaidally — 10/18/2022**
 
-Database rules were unstable and unsafe so I changed them
+Cleaned database
 
 **Fatima — 10/18/2022**
 
-Started on documentation 
+Worked on Documentation
 
 **Zainab Manack — 10/18/2022**
 
-Created user stories in taiga
+Updated Taiga
 
 **Mikhail — 10/18/2022**
 
-Added functionality for explore page
+Understanding environment variables
 
 **Ibrahim — 10/18/2022**
 
-Had a bug and fixed it
+Still trying to fix bot code
 
 **Fatima — 10/19/2022**
 
-Set up taiga tasks and assignments
+Fixed some UI issues 
 
 **Yusuf_ — 10/19/2022**
 
-Worked on register bug
+Proof-read documentation
 
 **Zainab Manack — 10/19/2022**
 
@@ -186,23 +186,19 @@ Worked on test cases
 
 **Mikhail — 10/19/2022**
 
-Worked on homepage front end
+Gave up on bot issue. Tried implementing other functionality
 
 **mzaidally — 10/19/2022**
 
-Worked on profile page front-end 
+Looked at alternative functionality
 
 **Ibrahim — 10/19/2022**
 
 Helped work with polishing of code
 
-**mzaidally — 10/19/2022**
-
-Stressful day working on the project at campus but made a lot of headway
-
 **Fatima — 10/19/2022**
 
-Continued working on documentation
+Commented code and removed boat anchors
 
 **Yusuf_ — 10/20/2022**
 
@@ -210,11 +206,11 @@ Worked on finalising code and fixing bugs
 
 **Zainab Manack — 10/20/2022**
 
-Tried creating editing nabber, did not work
+Worked on functionality for polish
 
 **Mikhail — 10/20/2022**
 
-Pushed finalised portion of code
+Opened a pull request
 
 **Ibrahim — 10/20/2022**
 
@@ -226,23 +222,23 @@ Pushed code to GitHub and worked on test cases
 
 **mzaidally — 10/20/2022**
 
-On the verge of finishing this sprints requirements
+Worked on polish
 
 **Zainab Manack — 10/21/2022**
 
-Continued working on test cases
+Proof-read documentation
 
 **Fatima — 10/21/2022**
 
-Worked on requirements documentation as well as meeting minutes and fixing UI 
+Fixed diagrams 
 
 **Ibrahim - 10/21/2022**
 
-Encountered some import errors so plan on fixing
+Finalised bot code and pushed to Github
 
 **Mikhail - 10/21/2022**
 
-Encountered some import errors with swiper, fixed it and uploaded test code 
+Checked that my code was commented and boat anchors were removed
 
 **Yusuf_ - 10/21/2022**
 
