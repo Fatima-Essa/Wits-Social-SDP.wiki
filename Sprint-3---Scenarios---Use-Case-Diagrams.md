@@ -58,7 +58,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![Login](https://user-images.githubusercontent.com/93796656/188798252-fd55c3f8-69f5-4bca-b472-baf8403be607.png)
+![Login](https://user-images.githubusercontent.com/93796656/201842604-f1051c14-b5e0-4682-814b-de2c44272ec4.png)
 
 
 ***
@@ -88,40 +88,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![NavBar drawio](https://user-images.githubusercontent.com/93796656/188819993-105f795d-024e-474b-831e-af1b02697567.png)
-
-***
-
-|Use Case Name   |Account Profile Page|
-|----------------|----------|
-|Initiating Actor|User|
-|Triggering Event|User desires to view account page and all relevant information to the account|
-|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
-|Postconditions  |-The user's will have access to all account page functionality <br /> -The user will be able to use the account pages services and view all account specific information|
-
-**Brief Description**
-
-The user has access to the account page which has varying functionality such as viewing information such as the amount of following and followers, the users post and the ability to create/update the users profile pic.
-
-**Basic Flow**
-
-User goes to account profile page via nav bar.
-User can view all account information.
-The user can view default bio.
-The user can view the amount of following and followers they have.
-User can view their posts and then interact with them.
-User can view who follows them and who they follow.
-The user upload a profile pic, view an existing profile pic, or update to a new profile pic.
-
-**Exceptions:**
-
-The user does not choose to be on the account page
-
-The system is offline
-
-**Use Case Diagram:**
-
-![AccountPage drawio](https://user-images.githubusercontent.com/93796656/195882610-b193252c-98e7-4cbe-b08e-634235ffc515.png)
+![NavBar drawio](https://user-images.githubusercontent.com/93796656/201841884-bbf458d9-fb76-4798-a330-722e39aa9c9b.png)
 
 ***
 
@@ -185,31 +152,64 @@ The system is offline
 
 ***
 
-|Use Case Name   |Explore Page|
+|Use Case Name   |Account Profile Page|
 |----------------|----------|
 |Initiating Actor|User|
-|Triggering Event|User desires use the platforms services namely services available on the explore page|
+|Triggering Event|User desires to view account page and all relevant information to the account|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
-|Postconditions  |-The user's will have access to all explore page functionality <br /> -The user will be able to use the explore pages functionality and view all specific/relevant information|
+|Postconditions  |-The user's will have access to all account page functionality <br /> -The user will be able to use the account pages services and view all account specific information|
 
 **Brief Description**
 
-The user has access to the explore page which has varying functionality. The functionality starts at viewing all posts which a user can interact with.
+The user has access to the account page which has varying functionality such as viewing information such as the amount of following and followers, the users post and the ability to create/update the users profile pic.
 
 **Basic Flow**
 
-User goes to explore page via nav-bar
-User can view all posts on the entire platform and interact with them
+User goes to account profile page via nav bar.
+User can view all account information.
+The user can view default bio.
+The user can view the amount of following and followers they have.
+User can view their posts and then interact with them.
+User can view who follows them and who they follow.
+The user upload a profile pic, view an existing profile pic, or update to a new profile pic.
 
 **Exceptions:**
 
-The user does not choose to be on the explore page
+The user does not choose to be on the account page
 
 The system is offline
 
 **Use Case Diagram:**
 
-![ExplorePagedrawio](https://user-images.githubusercontent.com/93796656/195883366-2970320f-3ac5-4513-839b-ff3d4d689389.png)
+![AccountPage drawio](https://user-images.githubusercontent.com/93796656/195882610-b193252c-98e7-4cbe-b08e-634235ffc515.png)
+
+***
+
+|Use Case Name   |Settings Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the settings page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all settings page functionality <br /> -The user will be able to use the settings page functionality and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the settings page which has varying functionality. The 2 main purposes of the settings page is for the user to change their full name and their bio
+
+**Basic Flow**
+
+User goes to settings page under profile pic in nav-bar
+User can change their bio and full name on the settings page 
+
+**Exceptions:**
+
+The user does not choose to be on the settings page
+
+The system is offline
+
+**Use Case Diagram:**
+
+![SettingsPage drawio](https://user-images.githubusercontent.com/93796656/195884832-b9a2b0bc-6267-4c41-b89e-0d4a4042f870.png)
 
 ***
 
@@ -240,34 +240,6 @@ The system is offline
 **Use Case Diagram:**
 
 ![SavedPosts drawio](https://user-images.githubusercontent.com/93796656/195883955-32e42dcc-552f-4516-843c-257b4dbab74a.png)
-
-***
-
-|Use Case Name   |Settings Page|
-|----------------|----------|
-|Initiating Actor|User|
-|Triggering Event|User desires use the platforms services namely services available on the settings page|
-|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
-|Postconditions  |-The user's will have access to all settings page functionality <br /> -The user will be able to use the settings page functionality and view all specific/relevant information|
-
-**Brief Description**
-
-The user has access to the settings page which has varying functionality. The 2 main purposes of the settings page is for the user to change their full name and their bio
-
-**Basic Flow**
-
-User goes to settings page under profile pic in nav-bar
-User can change their bio and full name on the settings page 
-
-**Exceptions:**
-
-The user does not choose to be on the settings page
-
-The system is offline
-
-**Use Case Diagram:**
-
-![SettingsPage drawio](https://user-images.githubusercontent.com/93796656/195884832-b9a2b0bc-6267-4c41-b89e-0d4a4042f870.png)
 
 ***
 
