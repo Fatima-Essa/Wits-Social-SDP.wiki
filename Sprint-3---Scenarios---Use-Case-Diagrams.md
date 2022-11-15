@@ -216,7 +216,7 @@ The system is offline
 |Use Case Name   |Saved Posts Page|
 |----------------|----------|
 |Initiating Actor|User|
-|Triggering Event|User desires use the platforms services namely services available on the explore page|
+|Triggering Event|User desires use the platforms services namely services available on the saved page|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
 |Postconditions  |-The user's will have access to all saved posts <br /> -The user will be able to use the saved posts pages functionality and view all specific/relevant information|
 
