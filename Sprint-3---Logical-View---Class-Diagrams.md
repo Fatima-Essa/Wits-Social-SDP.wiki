@@ -1,4 +1,4 @@
-In the below class diagram it can be seen that for out User table we have allocated a unique userID per user which is stored as a record with the users username, email, full name, as well as a list of all users followed by the account and following the account.
+In the below class diagram it can be seen that for out User table we have allocated a unique userID per user which is stored as a record with the users username, email, full name (which can be altered/changed as per the users request), as well as a list of all users followed by the account and following the account.
 Furthermore, this Users table is then linked to 3 other tables via the userID.
 
 The 4 tables being for bio, posts, profile pictures and saved posts.
