@@ -216,7 +216,7 @@ The system is offline
 |Use Case Name   |Saved Posts Page|
 |----------------|----------|
 |Initiating Actor|User|
-|Triggering Event|User desires use the platforms services namely services available on the explore page|
+|Triggering Event|User desires use the platforms services namely services available on the saved posts page|
 |Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
 |Postconditions  |-The user's will have access to all saved posts <br /> -The user will be able to use the saved posts pages functionality and view all specific/relevant information|
 
@@ -240,34 +240,6 @@ The system is offline
 **Use Case Diagram:**
 
 ![SavedPosts drawio](https://user-images.githubusercontent.com/93796656/195883955-32e42dcc-552f-4516-843c-257b4dbab74a.png)
-
-***
-
-|Use Case Name   |Explore Page|
-|----------------|----------|
-|Initiating Actor|User|
-|Triggering Event|User desires use the platforms services namely services available on the explore page|
-|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
-|Postconditions  |-The user's will have access to all explore page functionality <br /> -The user will be able to use the explore pages functionality and view all specific/relevant information|
-
-**Brief Description**
-
-The user has access to the explore page which has varying functionality. The functionality starts at viewing all posts which a user can interact with.
-
-**Basic Flow**
-
-User goes to explore page via nav-bar
-User can view all posts on the entire platform and interact with them
-
-**Exceptions:**
-
-The user does not choose to be on the explore page
-
-The system is offline
-
-**Use Case Diagram:**
-
-![ExplorePagedrawio](https://user-images.githubusercontent.com/93796656/195883366-2970320f-3ac5-4513-839b-ff3d4d689389.png)
 
 ***
 
@@ -358,3 +330,32 @@ The system is offline
 ![WitsSocialHelperBot drawio](https://user-images.githubusercontent.com/93796656/198660207-845e1686-f195-443d-9de5-422dfd43ff1c.png)
 
 ***
+
+|Use Case Name   |Explore Page|
+|----------------|----------|
+|Initiating Actor|User|
+|Triggering Event|User desires use the platforms services namely services available on the explore page|
+|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
+|Postconditions  |-The user's will have access to all explore page functionality <br /> -The user will be able to use the explore pages functionality and view all specific/relevant information|
+
+**Brief Description**
+
+The user has access to the explore page which has varying functionality. The functionality starts at viewing all posts which a user can interact with.
+
+**Basic Flow**
+
+User goes to explore page via nav-bar
+User can view all posts on the entire platform and interact with them
+
+**Exceptions:**
+
+The user does not choose to be on the explore page
+
+The system is offline
+
+**Use Case Diagram:**
+
+![ExplorePagedrawio](https://user-images.githubusercontent.com/93796656/195883366-2970320f-3ac5-4513-839b-ff3d4d689389.png)
+
+***
+
