@@ -56,7 +56,7 @@ This pop-up is rendered to allow users to create tweets. This method can be invo
 
 On the tweet homepage users are able to interact will all posts as much as they'd like. Users can also view other users profiles to follow them and view the rest of their account relevant information. Another set of functionality is the suggested users functionality.
 
-![Tweet HomePage](https://user-images.githubusercontent.com/93796656/198613493-191e23b8-abc0-4fca-a150-83297fefbed9.png)
+![Tweet HomePage](https://user-images.githubusercontent.com/93796656/201839916-116de98c-3ac6-44a0-8b50-97d530738764.png)
 
 ### Wits Social Helper Bot
 
@@ -68,5 +68,5 @@ This pop-up is rendered to allow users to have access to an AI helper that they 
 
 This page is rendered to allow users view all posts from all public users.
 
-![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
+![ExplorePage](https://user-images.githubusercontent.com/93796656/201840519-7d3da017-f50a-4423-bff4-0e1d29e61f59.png)
 
