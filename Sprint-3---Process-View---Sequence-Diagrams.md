@@ -10,18 +10,11 @@ On the registration page the user can enter their details and click the register
 
 **Once logged in various processes can take place. These processes have been split up into smaller sequence diagrams for better understanding.**
 
-### Profile Page
+### Navigation Bar
 
-Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts. Users can also view who are their followers/following.
+This navigation bar remains as a constant through out the application. It initially started with very few options with less than optimal functionality but will grow and expand through the sprints. Buttons on the navigation bar can be clicked and pressed on multiple times through the entire process of using the application.
 
-![ProfilePage](https://user-images.githubusercontent.com/93796656/195863833-6ab5c890-7849-4ac8-9ecb-ac013d9ffe00.png)
-
-### Homepage
-
-On the homepage users are able to interact will all posts as much as they'd like. Users can also view other users profiles to follow them and view the rest of their account relevant information.
-
-![HomePage](https://user-images.githubusercontent.com/93796656/195862682-c02f4a02-c6cb-4094-ad9b-90da8aa378a2.png)
-
+![NavBar](https://user-images.githubusercontent.com/93796656/201822474-8422b67b-e7de-4e43-bf56-7ad26359f737.png)
 
 ### Post Pop-up
 
@@ -29,11 +22,17 @@ This pop-up is rendered to allow users to create posts with captions. This metho
 
 ![PostPop-Up](https://user-images.githubusercontent.com/93796656/192206167-43e9b248-efa6-44b5-be59-b5e439c96d07.png)
 
-### Saved Posts Page
+### Homepage
 
-This page is rendered to allow users to view the posts that they have saved. This method can be invoked multiple times.
+On the homepage users are able to interact will all posts as much as they'd like. Users are able to click on posts to view them individually and in a larger formal. Users can also view other users profiles(by clicking on a suggested user or a username displayed on a post of comment) to follow them and view the rest of their account relevant information.
 
-![SavedPostsPage](https://user-images.githubusercontent.com/93796656/195862193-9896c0b1-309c-4e7a-aa9a-3847bb6313c9.png)
+![HomePage-4](https://user-images.githubusercontent.com/93796656/201836151-c4c1a699-1410-4eca-b171-cd967f25dca6.png)
+
+### Profile Page
+
+Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts. Users can also view who are their followers/following.
+
+![ProfilePage](https://user-images.githubusercontent.com/93796656/195863833-6ab5c890-7849-4ac8-9ecb-ac013d9ffe00.png)
 
 ### Settings Page
 
@@ -41,8 +40,8 @@ This page is rendered to allow users to change their bio and their full name.
 
 ![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
 
-### Explore Page
+### Saved Posts Page
 
-This page is rendered to allow users view all posts from all public users.
+This page is rendered to allow users to view the posts that they have saved. This method can be invoked multiple times.
 
-![SettingsPage](https://user-images.githubusercontent.com/93796656/195864995-4dd6baf5-787b-4ce4-b198-230c1e541585.png)
+![SavedPostsPage](https://user-images.githubusercontent.com/93796656/195862193-9896c0b1-309c-4e7a-aa9a-3847bb6313c9.png)
