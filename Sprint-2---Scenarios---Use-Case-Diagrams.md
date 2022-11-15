@@ -58,7 +58,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![Login](https://user-images.githubusercontent.com/93796656/188798252-fd55c3f8-69f5-4bca-b472-baf8403be607.png)
+![Login](https://user-images.githubusercontent.com/93796656/201842604-f1051c14-b5e0-4682-814b-de2c44272ec4.png)
 
 
 ***
@@ -88,39 +88,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![NavBar drawio](https://user-images.githubusercontent.com/93796656/188819993-105f795d-024e-474b-831e-af1b02697567.png)
-
-***
-
-|Use Case Name   |Account Profile Page|
-|----------------|----------|
-|Initiating Actor|User|
-|Triggering Event|User desires to view account page and all relevant information to the account|
-|Preconditions   |-The user must have access to an internet connection <br /> -The user must have access to the platform <br /> - The user must be registered and logged in|
-|Postconditions  |-The user's will have access to all account page functionality <br /> -The user will be able to use the account pages services and view all account specific information|
-
-**Brief Description**
-
-The user has access to the account page which has varying functionality such as viewing information such as the amount of following and followers, the users post and the ability to create/update the users profile pic.
-
-**Basic Flow**
-
-User goes to account profile page via nav bar.
-User can view all account information.
-The user can view default bio.
-The user can view the amount of following and followers they have.
-User can view their posts and then interact with them.
-The user upload a profile pic, view an existing profile pic, or update to a new profile pic.
-
-**Exceptions:**
-
-The user does not choose to be on the account page
-
-The system is offline
-
-**Use Case Diagram:**
-
-![AccountPage drawio](https://user-images.githubusercontent.com/93796656/192211027-f1f58a9f-8d0e-4681-bef8-77a91fd8d651.png)
+![NavBar drawio](https://user-images.githubusercontent.com/93796656/201841884-bbf458d9-fb76-4798-a330-722e39aa9c9b.png)
 
 ***
 
