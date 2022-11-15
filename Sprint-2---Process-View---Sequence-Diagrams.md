@@ -10,11 +10,17 @@ On the registration page the user can enter their details and click the register
 
 **Once logged in various processes can take place. These processes have been split up into smaller sequence diagrams for better understanding.**
 
-### Profile Page
+### Navigation Bar
 
-Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts.
+This navigation bar remains as a constant through out the application. It initially started with very few options with less than optimal functionality but will grow and expand through the sprints. Buttons on the navigation bar can be clicked and pressed on multiple times through the entire process of using the application.
 
-![ProfilePage](https://user-images.githubusercontent.com/93796656/192207165-52c53f07-63c7-46a4-9650-312463630d47.png)
+![NavBar](https://user-images.githubusercontent.com/93796656/201822474-8422b67b-e7de-4e43-bf56-7ad26359f737.png)
+
+### Post Pop-up
+
+This pop-up is rendered to allow users to create posts with captions. This method can be invoked multiple times.
+
+![PostPop-Up](https://user-images.githubusercontent.com/93796656/192206167-43e9b248-efa6-44b5-be59-b5e439c96d07.png)
 
 ### Homepage
 
@@ -22,8 +28,4 @@ On the homepage users are able to interact will all posts as much as they'd like
 
 ![HomePage](https://user-images.githubusercontent.com/93796656/192208892-e3fe8a79-189a-4628-8ec3-3fa9250122da.png)
 
-### Post Pop-up
 
-This pop-up is rendered to allow users to create posts with captions. This method can be invoked multiple times.
-
-![PostPop-Up](https://user-images.githubusercontent.com/93796656/192206167-43e9b248-efa6-44b5-be59-b5e439c96d07.png)
