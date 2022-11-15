@@ -1,6 +1,6 @@
 **The following is a list of initial high-level requirements as specified by the client for the product by the end of the first sprint:**
 
-6 functional User Stories - Registration, Login, Forgot Password, Navigation Bar, Post and Logout
+**6 functional User Stories** - Registration, Login, Forgot Password, Navigation Bar, Post and Logout
 * **Registration** - The ability for a user to register and use the application. They should be able to sign-up using a unique email address and create a password.
 * **Login** - If a user has already been registered they should have the ability to login using they email address and password. This should cross reference with the database to ensure optimal security and thus if all inout is correct the user should be able to proceed.
 * **Forgot Password** - If a user is already register but has forgotten their password, the user should be able to reset password via an email sent to them
@@ -9,7 +9,7 @@
 
 **The following is a list of initial high-level requirements as specified by the client for the product by the end of the second sprint:**
 
-6 functional User Stories - Posts Homepage, Like Posts, Comment on Posts, Suggested Users, Other Users Account Page, Follow Users 
+**6 functional User Stories** - Posts Homepage, Like Posts, Comment on Posts, Suggested Users, Other Users Account Page, Follow Users 
 * **Posts Homepage** - All users should be able to view all posts.
 * **Like Posts** - All users should be able to like existing posts.
 * **Comment on Posts** - All users should be able to comment on existing posts.
@@ -19,7 +19,7 @@
 
 **The following is a list of initial high-level requirements as specified by the client for the product by the end of the third sprint:**
 
-6 functional User Stories - Personal Account/Profile Page, Profile Picture, Change Bio, Change Full name, Save Posts, View Saved Posts
+**6 functional User Stories** - Personal Account/Profile Page, Profile Picture, Change Bio, Change Full name, Save Posts, View Saved Posts
 * **Personal Account/Profile Page** - The ability for a user to view they own profile page and have access to all information and functionality.
 * **Profile Picture** - The ability for a user to upload a profile picture. They should be able now see their set profile picture.
 * **Change Bio** - A user should have the ability to change their bio from the default to a newly desired one.
@@ -29,7 +29,7 @@
 
 **The following is a list of initial high-level requirements as specified by the client for the product by the end of the forth sprint:**
 
-6 functional User Stories - Tweet, View Tweets, Like Tweet, Reply to a Tweet, Explore Page, Wits Social Helper Bot
+**6 functional User Stories** - Tweet, View Tweets, Like Tweet, Reply to a Tweet, Explore Page, Wits Social Helper Bot
 * **Tweet** - Once user is successfully authenticated and logged in they should be able to post a tweet. This tweet should be viewable where applicable.
 * **Tweets Homepage** - All users should be able to view all tweets.
 * **Like Tweets** - All users should be able to like existing tweets.
