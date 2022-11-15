@@ -1,4 +1,4 @@
-The following is a list of initial high-level requirements as specified by the client for the product by the end of the first sprint:
+**The following is a list of initial high-level requirements as specified by the client for the product by the end of the first sprint:**
 
 6 functional User Stories - Registration, Login, Email Validation, Forgot Password, Profile Page and Logout
 * **Registration** - The ability for a user to register and use the application. They should be able to sign-up using a unique email address and create a password.
@@ -8,7 +8,7 @@ The following is a list of initial high-level requirements as specified by the c
 * **Profile Page** - Once logged-in or registered the user will be transferred to the profile page. Here a user should be able to fire their account information
 * **Logout** - The ability for a user to logout of their account
 
-The following is a list of initial high-level requirements as specified by the client for the product by the end of the second sprint:
+**The following is a list of initial high-level requirements as specified by the client for the product by the end of the second sprint:**
 
 6 functional User Stories - Profile Picture, Change Profile Picture, Post, Like Posts, Comment on Posts and Follow Users 
 * **Profile Picture** - The ability for a user to upload a profile picture. They should be able now see their set profile picture.
@@ -17,3 +17,11 @@ The following is a list of initial high-level requirements as specified by the c
 * **Like Posts** - All users should be able to like existing posts.
 * **Comment on Posts** - All users should be able to comment on existing posts.
 * **Follow Users** - The ability for a user to follow other existing accounts, and be followed.
+
+**The following is a list of initial high-level requirements as specified by the client for the product by the end of the third sprint:**
+
+6 functional User Stories - 
+
+**The following is a list of initial high-level requirements as specified by the client for the product by the end of the forth sprint:**
+
+6 functional User Stories -
