@@ -30,9 +30,9 @@ On the homepage users are able to interact will all posts as much as they'd like
 
 ### Profile Page
 
-Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts. Users can also view who are their followers/following.
+Here users can view the amount of followers they have obtained and the amount they follow. Users can upload profile pictures and view their posts as well as interact with their posts.
 
-![ProfilePage](https://user-images.githubusercontent.com/93796656/195863833-6ab5c890-7849-4ac8-9ecb-ac013d9ffe00.png)
+![ProfilePage-2](https://user-images.githubusercontent.com/93796656/201837393-5d9d245b-e74b-4d05-9711-437f527d2a76.png)
 
 ### Settings Page
 
@@ -44,4 +44,5 @@ This page is rendered to allow users to change their bio and their full name.
 
 This page is rendered to allow users to view the posts that they have saved. This method can be invoked multiple times.
 
-![SavedPostsPage](https://user-images.githubusercontent.com/93796656/195862193-9896c0b1-309c-4e7a-aa9a-3847bb6313c9.png)
+![SavedPostsPage](https://user-images.githubusercontent.com/93796656/201839083-b9a4e42e-eabf-4070-92fb-be1bd139392e.png)
+
