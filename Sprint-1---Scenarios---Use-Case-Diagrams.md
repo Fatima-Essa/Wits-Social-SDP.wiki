@@ -58,7 +58,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![Login](https://user-images.githubusercontent.com/93796656/188798252-fd55c3f8-69f5-4bca-b472-baf8403be607.png)
+![Login](https://user-images.githubusercontent.com/93796656/201842604-f1051c14-b5e0-4682-814b-de2c44272ec4.png)
 
 
 ***
@@ -88,7 +88,7 @@ The system is offline
 
 **Use Case Diagram:**
 
-![NavBar drawio](https://user-images.githubusercontent.com/93796656/188819993-105f795d-024e-474b-831e-af1b02697567.png)
+![NavBar drawio](https://user-images.githubusercontent.com/93796656/201841884-bbf458d9-fb76-4798-a330-722e39aa9c9b.png)
 
 ***
 
