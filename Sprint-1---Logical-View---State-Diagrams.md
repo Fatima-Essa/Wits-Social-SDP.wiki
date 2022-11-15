@@ -1,3 +1,4 @@
-The following state diagram ives a dynamic view of our objects We can see how each state is defined and the transitions between these states
+The following state diagram gives a dynamic view of our objects We can see how each state is defined and the transitions between these states
 
-![StateDiagram drawio](https://user-images.githubusercontent.com/93796656/188796840-dacca51b-c272-4268-b2ee-18e3f43407d0.png)
+![StateDiagram2 drawio-2-2](https://user-images.githubusercontent.com/93796656/201856702-02fad0bf-dbd4-436e-acf9-3a38684fc68e.png)
+
