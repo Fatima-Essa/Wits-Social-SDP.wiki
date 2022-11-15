@@ -26,5 +26,5 @@ This pop-up is rendered to allow users to create posts with captions. This metho
 
 On the homepage users are able to interact will all posts as much as they'd like. Users are able to click on posts to view them individually and in a larger formal. Users can also view other users profiles(by clicking on a suggested user or a username displayed on a post of comment) to follow them and view the rest of their account relevant information.
 
-![HomePage-3](https://user-images.githubusercontent.com/93796656/201835497-4007bbcb-bbe1-42b4-b12e-0dff3a3ed4e9.png)
+![HomePage-4](https://user-images.githubusercontent.com/93796656/201836234-a12c5e07-c37e-415d-a8dd-5ba7216f1d5b.png)
 
