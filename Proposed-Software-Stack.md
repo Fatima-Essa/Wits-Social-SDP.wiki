@@ -2,6 +2,7 @@
 
 * JavaScript and Node.js for React
 * JavaScript for Firebase 
+* HTML for front-end 
 
 ## Framework
 
